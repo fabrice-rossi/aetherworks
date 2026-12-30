@@ -13,6 +13,10 @@ determine everything that can be observed: the traits of an ingredient,
 the spectrum of a brew, the potion that a recipe gives. The work of the
 course is to find this hidden structure from the observations.
 
+The [web page of the course](https://aetherworks.apiacoa.org) gives its
+two books: the *world guide*, about the course, and *A Treatise on the
+Turning Wheel*, about the world and its laws.
+
 The package has two sides:
 
 - **the canonical world**, on your computer: a world to practise on,

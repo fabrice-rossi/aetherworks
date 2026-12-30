@@ -1,6 +1,6 @@
 Package: aetherworks
 Title: A Simulated Alchemy World for Unsupervised Learning
-Version: 0.0.0.9000
+Version: 0.1.0
 Authors@R:
     person("Fabrice", "Rossi", , "rossi@ceremade.dauphine.fr", role = c("aut", "cre"))
 Description: Simulates Aetherworks, a steampunk alchemy world made for a
