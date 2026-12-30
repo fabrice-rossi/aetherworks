@@ -1,0 +1,36 @@
+Package: aetherworks
+Title: A Simulated Alchemy World for Unsupervised Learning
+Version: 0.0.0.9000
+Authors@R:
+    person("Fabrice", "Rossi", , "rossi@ceremade.dauphine.fr", role = c("aut", "cre"))
+Description: Simulates Aetherworks, a steampunk alchemy world made for a
+    course on unsupervised learning, in which a few hidden essences and
+    eight laws determine everything that can be observed. Provides the
+    engine that brews recipes and reads bodies with noisy instruments, a
+    canonical world to practise on, with its records and their truth, and a
+    client for the course server.
+License: GPL (>= 3)
+URL: https://github.com/fabrice-rossi/aetherworks
+BugReports: https://github.com/fabrice-rossi/aetherworks/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 4.3)
+Imports:
+    digest,
+    grDevices,
+    jsonlite,
+    Rcpp,
+    rlang,
+    stats,
+    tools,
+    withr
+LinkingTo:
+    Rcpp
+Suggests:
+    ggplot2,
+    httr2 (>= 1.1.0),
+    patchwork,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2
